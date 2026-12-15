@@ -38,9 +38,9 @@ CI_ENVIRONMENT = development
 #--------------------------------------------------------------------
 
 database.default.hostname = localhost
-database.default.database = dekolorr_licenta
-database.default.username = dekolorr_licenta
-database.default.password = K]nPn#Y9]4gI
+database.default.database =
+database.default.username =
+database.default.password =
 database.default.DBDriver = MySQLi
 # database.default.DBPrefix =
 
