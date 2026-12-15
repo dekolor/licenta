@@ -5,6 +5,11 @@
 !system/cache/*
 !*/cache/index.html
 !*/cache/.htaccess
+writable/session/*
+!writable/session/index.html
+writable/logs/*
+!writable/logs/index.html
+public/error_log
 
 user_guide_src/build/*
 user_guide_src/cilexer/build/*
