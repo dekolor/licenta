@@ -58,7 +58,7 @@
 
                 <div class="container-login100">
                     <div class="wrap-login100 p-6">
-                        <form class="login100-form validate-form" action="<?php echo base_url(); ?>/SigninController/loginAuth" method="post">
+                        <form class="login100-form validate-form" action="<?php echo base_url('signin'); ?>" method="post">
                             <span class="login100-form-title pb-5">
                                 Login
                             </span>

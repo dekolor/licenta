@@ -21,7 +21,7 @@ $routes->setDefaultController('Home');
 $routes->setDefaultMethod('index');
 $routes->setTranslateURIDashes(false);
 $routes->set404Override();
-$routes->setAutoRoute(true);
+$routes->setAutoRoute(false);
 
 /*
  * --------------------------------------------------------------------
@@ -33,7 +33,9 @@ $routes->setAutoRoute(true);
 // route since we don't have to scan directories.
 $routes->get('/', 'LicentaHome::index', ['filter' => 'authGuard']);
 $routes->get('/signup', 'SignupController::index');
+$routes->post('/signup', 'SignupController::store');
 $routes->get('/signin', 'SigninController::index');
+$routes->post('/signin', 'SigninController::loginAuth');
 $routes->get('/profile', 'ProfileController::index', ['filter' => 'authGuard']);
 $routes->get('/devices', 'DeviceController::index', ['filter' => 'authGuard']);
 $routes->get('/devices/tv', 'DeviceController::tvlist', ['filter' => 'authGuard']);
